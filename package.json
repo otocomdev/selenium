@@ -1,0 +1,17 @@
+{
+  "name": "selenium-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node tum-turkiye-galeri-final-selenium.js",
+    "test": "node test.js",
+    "demo": "node index.js"
+  },
+  "keywords": ["selenium", "automation", "testing"],
+  "author": "",
+  "license": "ISC",
+  "description": "Selenium WebDriver ile basit web otomasyon projesi",
+  "dependencies": {
+    "selenium-webdriver": "^4.15.0"
+  }
+}
