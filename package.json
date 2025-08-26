@@ -1,17 +1,23 @@
 {
   "name": "selenium-project",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node tum-turkiye-galeri-final-selenium.js",
+    "start": "node server.js",
+    "selenium": "node tum-turkiye-galeri-final-selenium.js",
     "test": "node test.js",
-    "demo": "node index.js"
+    "demo": "node index.js",
+    "dev": "nodemon server.js"
   },
-  "keywords": ["selenium", "automation", "testing"],
+  "keywords": ["selenium", "automation", "testing", "express", "api"],
   "author": "",
   "license": "ISC",
-  "description": "Selenium WebDriver ile basit web otomasyon projesi",
+  "description": "Selenium WebDriver ile telefon numarası çekme sistemi ve Express API",
   "dependencies": {
-    "selenium-webdriver": "^4.15.0"
+    "selenium-webdriver": "^4.15.0",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
   }
 }

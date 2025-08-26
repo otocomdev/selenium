@@ -1,0 +1,27 @@
+[2025-08-26T12:55:24.262Z] 🚀 === TÜM TÜRKİYE GALERİ EKİBİMİZ SAYFASI TELEFON ÇEKME SİSTEMİ ===
+[2025-08-26T12:55:24.265Z] 📋 1802 Türkiye galerisi URL'si yüklendi (tum-galeri-url.txt)
+[2025-08-26T12:55:24.265Z] 📋 1802 Türkiye galerisi işlenecek
+[2025-08-26T12:55:24.265Z] 
+🏢 === GALERİ 1/1802: KUYUCUGALERI ===
+[2025-08-26T12:55:25.166Z] ✅ Chrome driver oluşturuldu
+[2025-08-26T12:55:25.166Z] 🏢 kuyucugaleri ekibimiz sayfasına gidiliyor: https://kuyucugaleri.sahibinden.com/ekibimiz
+[2025-08-26T12:55:32.262Z] ⚠️ Cloudflare koruması tespit edildi, bekleniyor...
+[2025-08-26T12:55:34.156Z] ✅ Cloudflare koruması geçildi!
+[2025-08-26T12:55:37.477Z] ✅ İnsan davranışı simüle edildi
+[2025-08-26T12:55:37.479Z] 🔍 kuyucugaleri - "Telefonu Göster" butonları aranıyor...
+[2025-08-26T12:55:37.495Z] 📱 Sayfada "0" adet "Telefonu Göster" metni bulundu
+[2025-08-26T12:55:37.548Z] ❌ kuyucugaleri - "Telefonu Göster" butonu bulunamadı
+[2025-08-26T12:55:37.548Z] ⚠️ kuyucugaleri - Telefon bulunamadı
+[2025-08-26T12:55:37.604Z] 🔒 kuyucugaleri - Driver temizlendi
+[2025-08-26T12:55:37.604Z] ⏳ Sonraki galeri için 3 saniye bekleniyor...
+[2025-08-26T12:55:40.954Z] 
+🏢 === GALERİ 2/1802: GALERISULEYMAN ===
+[2025-08-26T12:55:41.377Z] ✅ Chrome driver oluşturuldu
+[2025-08-26T12:55:41.377Z] 🏢 galerisuleyman ekibimiz sayfasına gidiliyor: https://galerisuleyman.sahibinden.com/ekibimiz
+[2025-08-26T12:55:46.969Z] ❌ galerisuleyman - Galeri işleme hatası: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=139.0.7258.139)
+[2025-08-26T12:55:46.970Z] 📊 galerisuleyman - 0 telefon numarası bulundu
+[2025-08-26T12:55:46.970Z] ⚠️ galerisuleyman - Telefon bulunamadı
+[2025-08-26T12:55:47.027Z] 🔒 galerisuleyman - Driver temizlendi
+[2025-08-26T12:55:47.027Z] ⏳ Sonraki galeri için 4 saniye bekleniyor...
